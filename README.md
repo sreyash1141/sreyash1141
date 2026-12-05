@@ -124,7 +124,6 @@ More work: [Movie Database](https://github.com/sreyash1141/Movie-database-projec
 
 <p align="center">
   <a href="https://github.com/sreyash1141"><img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00C2FF" alt="GitHub" /></a>
-  <a href="mailto:sreyash.mohapatra1141@gmail.com"><img src="https://img.shields.io/badge/Email-050816?style=for-the-badge&logo=gmail&logoColor=00C2FF" alt="Email" /></a>
 </p>
 
 <p align="center">
