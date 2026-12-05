@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,50:0B1220,100:00C2FF&text=Sreyash%20Mohapatra&fontColor=E6F7FF&fontSize=42&fontAlignY=38&desc=Backend%20%7C%20Systems%20%7C%20Problem%20Solving&descAlignY=60&animation=fadeIn" alt="Sreyash Mohapatra banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,50:0B1220,100:00C2FF&text=Sreyash%20Das&fontColor=E6F7FF&fontSize=42&fontAlignY=38&desc=Backend%20%7C%20Systems%20%7C%20Problem%20Solving&descAlignY=60&animation=fadeIn" alt="Sreyash Das banner" width="100%" />
 </p>
 
 <p align="center">
